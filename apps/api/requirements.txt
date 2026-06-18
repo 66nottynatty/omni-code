@@ -19,7 +19,7 @@ flower==2.0.1
 slowapi==0.1.9
 structlog==24.1.0
 python-jose[cryptography]==3.3.0
-cryptography==42.0.5
+cryptography==48.0.1
 asgi-correlation-id==4.1.0
 pydantic==2.6.4
 email-validator==2.1.1
